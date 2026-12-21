@@ -4,9 +4,9 @@
 
 SyncBoard is a full-stack project and team management platform.
 
-Originally developed as part of the APPZEON Junior Full Stack Developer interview assessment, this deployment branch introduces the SyncBoard brand and prepares the application for cloud hosting.
+Originally developed as part of the APPZEON Junior Full Stack Developer interview assessment, SyncBoard is now maintained as an independent project and is being prepared for cloud hosting.
 
-The original assessment submission is preserved on the main branch. Historical screenshots and assessment evidence may retain the APPZEON branding.
+The original assessment submission is preserved in the separate APPZEON repository. Historical screenshots and assessment evidence may retain the APPZEON branding.
 
 The application enables administrators, project managers and developers to collaborate through secure, role-based project management, task assignment, progress tracking, comments, activity history and analytics.
 
@@ -74,7 +74,7 @@ PostgreSQL Database
 ## Project Structure
 
 ```text
-appzeon-pm-platform/
+syncboard/
 ├── backend/
 │   ├── app/
 │   │   ├── core/
@@ -129,11 +129,11 @@ Python virtual environment support must also be installed.
 ### 1. Clone the repository
 
 ```bash
-git clone -b deployment https://github.com/naveenkumar-rm/appzeon-pm-platform.git
-cd appzeon-pm-platform
+git clone https://github.com/naveenkumar-rm/syncboard.git
+cd syncboard
 ```
 
-The deployment branch contains the SyncBoard version of the application.
+This repository contains the independent SyncBoard application.
 
 ### 2. Configure PostgreSQL
 
