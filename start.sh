@@ -16,7 +16,7 @@ FRONTEND_PID=""
 mkdir -p "$RUNTIME_DIR"
 
 echo "========================================"
-echo " APPZEON Project Management Platform"
+echo " SyncBoard Project Management Platform"
 echo "========================================"
 
 fail() {
@@ -216,7 +216,7 @@ wait_for_service \
 
 echo ""
 echo "========================================"
-echo " APPZEON STARTED SUCCESSFULLY"
+echo " SyncBoard STARTED SUCCESSFULLY"
 echo "========================================"
 echo ""
 echo "Frontend:  http://127.0.0.1:3000"

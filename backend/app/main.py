@@ -17,7 +17,7 @@ from app.routers import (
 
 
 app = FastAPI(
-    title="APPZEON Project Management API",
+    title="SyncBoard Project Management API",
     description="Project and Team Management System",
     version="1.0.0",
 )
@@ -58,7 +58,7 @@ app.include_router(dashboard.router)
 @app.get("/", tags=["System"])
 def root():
     return {
-        "message": "APPZEON Project Management API",
+        "message": "SyncBoard Project Management API",
         "status": "success",
     }
 

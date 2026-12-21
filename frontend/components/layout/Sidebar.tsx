@@ -15,6 +15,7 @@ import {
   X,
 } from "lucide-react";
 
+import BrandLogo from "@/components/branding/BrandLogo";
 import { useAuth } from "@/context/AuthContext";
 import type { UserRole } from "@/types/auth";
 
@@ -93,13 +94,11 @@ export default function Sidebar({
           ${open ? "translate-x-0" : "-translate-x-full"}`}
       >
         <div className="flex items-center gap-3 p-6 border-b border-slate-800">
-          <div className="bg-blue-600 rounded-xl p-2.5">
-            <LayoutDashboard size={24} />
-          </div>
+          <BrandLogo size={44} />
 
           <div>
             <h1 className="font-bold text-xl">
-              APPZEON
+              SyncBoard
             </h1>
             <p className="text-xs text-slate-400">
               Project Management

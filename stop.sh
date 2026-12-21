@@ -6,7 +6,7 @@ ROOT_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
 RUNTIME_DIR="$ROOT_DIR/.runtime"
 
 echo "========================================"
-echo " Stopping APPZEON Platform"
+echo " Stopping SyncBoard Platform"
 echo "========================================"
 
 stop_service() {
@@ -97,6 +97,6 @@ if [[ "$FAILED" -ne 0 ]]; then
 fi
 
 echo "========================================"
-echo " APPZEON STOPPED SUCCESSFULLY"
+echo " SyncBoard STOPPED SUCCESSFULLY"
 echo "========================================"
 echo "PostgreSQL service has not been stopped."

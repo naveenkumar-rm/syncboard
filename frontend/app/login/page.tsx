@@ -11,11 +11,11 @@ import {
   EyeOff,
   Mail,
   LockKeyhole,
-  LayoutDashboard,
   CheckCircle2,
   Loader2,
 } from "lucide-react";
 
+import BrandLogo from "@/components/branding/BrandLogo";
 import { useAuth } from "@/context/AuthContext";
 
 export default function LoginPage() {
@@ -84,13 +84,11 @@ export default function LoginPage() {
         p-12 xl:p-16">
 
         <div className="flex items-center gap-3">
-          <div className="bg-blue-600 p-3 rounded-xl">
-            <LayoutDashboard size={26} />
-          </div>
+          <BrandLogo size={48} />
 
           <div>
             <h1 className="text-2xl font-bold">
-              APPZEON
+              SyncBoard
             </h1>
 
             <p className="text-xs text-slate-400">
@@ -143,7 +141,7 @@ export default function LoginPage() {
         </div>
 
         <p className="text-sm text-slate-400">
-          APPZEON Project Management Platform
+          SyncBoard Project Management Platform
         </p>
       </section>
 
@@ -157,14 +155,10 @@ export default function LoginPage() {
           <div className="lg:hidden flex
             items-center gap-3 mb-10">
 
-            <div className="bg-blue-600 text-white
-              p-3 rounded-xl">
-
-              <LayoutDashboard size={24} />
-            </div>
+            <BrandLogo size={48} />
 
             <span className="text-2xl font-bold">
-              APPZEON
+              SyncBoard
             </span>
           </div>
 

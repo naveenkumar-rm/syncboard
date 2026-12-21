@@ -12,7 +12,7 @@ from app.core.security import hash_password
 
 def create_admin():
 
-    print("APPZEON - Create Administrator")
+    print("SyncBoard - Create Administrator")
     print("-" * 35)
 
     full_name = input("Full name: ").strip()
