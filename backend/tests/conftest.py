@@ -5,6 +5,9 @@ from sqlalchemy import text
 from fastapi.testclient import TestClient
 
 # Set the test database before importing the application.
+os.environ["DATABASE_URL"] = ""
+os.environ["DB_HOST"] = "127.0.0.1"
+os.environ["DB_PORT"] = "5432"
 os.environ["DB_NAME"] = "appzeon_test_db"
 
 from app.database.connection import (
@@ -26,7 +29,11 @@ TEST_PASSWORD = "TestOnlyPassword123!"
 @pytest.fixture(scope="session", autouse=True)
 def setup_test_database():
     # Prevent accidental testing against the main database.
-    if engine.url.database != "appzeon_test_db":
+    if (
+        engine.url.database != "appzeon_test_db"
+        or engine.url.host != "127.0.0.1"
+        or engine.url.port != 5432
+    ):
         raise RuntimeError(
             "Unsafe database configuration. Testing stopped."
         )

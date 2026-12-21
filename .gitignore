@@ -53,3 +53,4 @@ Thumbs.db
 # Database backups
 *.dump
 *.backup
+.neon
